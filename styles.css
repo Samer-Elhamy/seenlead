@@ -158,11 +158,33 @@ p {
 /* Nav */
 .site-header {
   position: sticky;
-  top: 35px;
+  top: 0;
   z-index: 90;
   background: var(--nav-bg);
-  backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--stroke);
+}
+
+.intro-video {
+  background: var(--page);
+}
+
+.video-frame {
+  width: min(100%, 960px);
+  margin: 24px auto 0;
+  overflow: hidden;
+  border: 1px solid var(--stroke);
+  border-radius: 20px;
+  background: #000;
+  box-shadow: var(--shadow-lg);
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
 }
 
 .nav {
