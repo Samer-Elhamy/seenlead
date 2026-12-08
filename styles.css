@@ -192,7 +192,9 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 12px 0;
+  height: 70px;
+  min-height: 70px;
+  padding-block: 16px;
 }
 
 .brand {
