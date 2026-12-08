@@ -158,33 +158,11 @@ p {
 /* Nav */
 .site-header {
   position: sticky;
-  top: 0;
+  top: 35px;
   z-index: 90;
   background: var(--nav-bg);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px) saturate(1.2);
   border-bottom: 1px solid var(--stroke);
-}
-
-.intro-video {
-  background: var(--page);
-}
-
-.video-frame {
-  width: min(100%, 960px);
-  margin: 24px auto 0;
-  overflow: hidden;
-  border: 1px solid var(--stroke);
-  border-radius: 20px;
-  background: #000;
-  box-shadow: var(--shadow-lg);
-}
-
-.video-frame video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  background: #000;
 }
 
 .nav {
@@ -192,9 +170,7 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 70px;
-  min-height: 70px;
-  padding-block: 16px;
+  padding: 12px 0;
 }
 
 .brand {
